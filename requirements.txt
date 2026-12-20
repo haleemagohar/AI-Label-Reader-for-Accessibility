@@ -1,0 +1,6 @@
+# Packages the app needs to run.  Install with:  python -m pip install -r requirements.txt
+httpx>=0.27,<1            # async HTTP client: OCR.space API and web scraping
+beautifulsoup4>=4.12      # HTML parsing for web scraping
+pillow>=11.0              # image loading, rotation, resizing and the preview
+comtypes>=1.4 ; sys_platform == "win32"   # Windows SAPI speech (main voice)
+pyttsx3>=2.98 ; sys_platform == "win32"   # fallback voice (also installs pywin32)

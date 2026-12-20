@@ -1,0 +1,13 @@
+[project]
+name = "ai-label-reader"
+version = "4.0"
+description = "Reads product labels aloud and explains them in plain language, for people with low vision or reading difficulties."
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-ra"
+markers = [
+    "gui: opens a real Tkinter window (skipped when no display is available)",
+]
